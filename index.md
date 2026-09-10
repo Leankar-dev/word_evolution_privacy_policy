@@ -4,7 +4,7 @@ Available languages: [English](#privacy-policy--word-evolution) · [Português (
 
 ---
 
-**Last updated:** July 26, 2026
+**Last updated:** September 10, 2026
 
 This Privacy Policy describes how the **Word Evolution** app ("the App", "we") handles user information. The App is developed and maintained by **Leankar.dev**.
 
@@ -18,7 +18,7 @@ By installing or using the App, you agree to the terms described in this policy.
 
 ## 2. Summary in one sentence
 
-Word Evolution **does not collect, transmit, or share personal data with any server**. All game progress, statistics, and settings are stored **exclusively on your device**.
+Word Evolution stores your game progress, statistics, and settings **exclusively on your device**; the App displays ads through a third-party advertising partner, which processes a device advertising identifier and related technical data as described in Section 6.
 
 ## 3. What data the App stores
 
@@ -39,17 +39,28 @@ Word Evolution does not request or access:
 - Camera or microphone;
 - Contacts, calendar, or other installed apps;
 - External storage beyond what is required for its own operation;
-- Advertising identifiers, cross-app tracking data, or biometric data.
+- Biometric data.
 
-The App works **entirely offline**, and the version published on app stores does not request internet access permission.
+The App requires internet access to load and display ads, as described in Section 6.
 
 ## 5. Sharing data with third parties
 
-We do not share, sell, or transmit data to third parties, because no data ever leaves your device. The App currently does not integrate any advertising SDK, remote (cloud) analytics service, or third-party platform.
+Your game progress, statistics, and settings never leave your device. The App does integrate one third-party advertising SDK — see Section 6 — which processes a limited set of technical data on its own, independently of the App's local database.
 
-## 6. Ads and in-app purchases (future use)
+## 6. Ads
 
-As of the date of this policy, the App **does not display ads** and **does not offer in-app purchases**. Should these features be added in future versions (for example, ads via Google AdMob or in-app purchases), this policy will be updated in advance to clearly describe which data would then be processed, for what purpose, and by which partners, before such features go live.
+The App displays banner and interstitial ads through **LevelPlay**, Unity's ad mediation platform. In the App's current configuration, ads are served through Unity's own ad network (Unity Ads and ironSource); this may change in future updates, in which case this policy will be updated accordingly.
+
+To do this, the App and Unity, as our advertising partner, may process:
+
+- Your device's advertising identifier (Advertising ID / `AD_ID`);
+- Technical device and app information (such as device manufacturer/model, operating system, language, mobile carrier, connection type, and available storage);
+- Your device's IP address, and an approximate location derived from it;
+- Information about ads shown and interacted with (ad type, content, and engagement), used for ad delivery, fraud prevention and, where you allow it, ad personalization.
+
+Before the first ad is shown, the App displays a consent dialog. You can allow or decline personalized ads there, and you can change your personalized ads preference at any time in **Settings**. This data is processed by our advertising partners under their own privacy policies; it is not linked to your name, email, or any App account, since the App has no account system.
+
+The App does not offer in-app purchases.
 
 ## 7. Children
 
@@ -83,7 +94,7 @@ If you have questions about this Privacy Policy, please contact us:
 
 # Política de Privacidade — Word Evolution
 
-**Última atualização:** 26 de julho de 2026
+**Última atualização:** 10 de setembro de 2026
 
 Esta Política de Privacidade descreve como o aplicativo **Word Evolution** ("o Aplicativo", "nós") trata as informações dos usuários. O Aplicativo é desenvolvido e mantido por **Leankar.dev**.
 
@@ -97,7 +108,7 @@ Ao instalar ou usar o Aplicativo, você concorda com os termos descritos nesta p
 
 ## 2. Resumo em uma frase
 
-O Word Evolution **não coleta, não transmite e não compartilha dados pessoais com nenhum servidor**. Todo o progresso, as estatísticas e as configurações do jogo são armazenados **exclusivamente no seu dispositivo**.
+O Word Evolution armazena seu progresso, estatísticas e configurações **exclusivamente no seu dispositivo**; o Aplicativo exibe anúncios por meio de um parceiro de publicidade terceiro, que processa um identificador de publicidade do dispositivo e dados técnicos relacionados, conforme descrito na Seção 6.
 
 ## 3. Quais dados o Aplicativo armazena
 
@@ -118,17 +129,28 @@ O Word Evolution não solicita nem acessa:
 - Câmera ou microfone;
 - Contatos, calendário ou outros aplicativos instalados;
 - Armazenamento externo além do necessário para seu próprio funcionamento;
-- Identificadores de publicidade, dados de rastreamento entre aplicativos ou dados biométricos.
+- Dados biométricos.
 
-O Aplicativo funciona **totalmente offline** e, na versão publicada nas lojas, não solicita permissão de acesso à internet.
+O Aplicativo exige acesso à internet para carregar e exibir anúncios, conforme descrito na Seção 6.
 
 ## 5. Compartilhamento de dados com terceiros
 
-Não compartilhamos, vendemos ou transmitimos dados a terceiros, porque nenhum dado sai do seu dispositivo. O Aplicativo não integra atualmente nenhum SDK de publicidade, análise remota (analytics em nuvem) ou plataforma de terceiros.
+Seu progresso, estatísticas e configurações de jogo nunca saem do seu dispositivo. O Aplicativo integra um SDK de publicidade de terceiros — ver Seção 6 — que processa, por conta própria, um conjunto limitado de dados técnicos, de forma independente do banco de dados local do Aplicativo.
 
-## 6. Anúncios e compras dentro do aplicativo (uso futuro)
+## 6. Anúncios
 
-Na data desta política, o Aplicativo **não exibe anúncios** e **não oferece compras dentro do aplicativo**. Caso essas funcionalidades venham a ser adicionadas em versões futuras (por exemplo, anúncios via Google AdMob ou compras no aplicativo), esta política será atualizada previamente para descrever, de forma clara, quais dados passam a ser processados, com qual finalidade e por quais parceiros, antes de tais recursos entrarem em vigor.
+O Aplicativo exibe anúncios em banner e intersticiais por meio do **LevelPlay**, a plataforma de mediação de anúncios da Unity. Na configuração atual do Aplicativo, os anúncios são veiculados pela própria rede da Unity (Unity Ads e ironSource); isso pode mudar em atualizações futuras, e esta política será atualizada de acordo.
+
+Para isso, o Aplicativo e a Unity, como nosso parceiro de publicidade, podem processar:
+
+- O identificador de publicidade do seu dispositivo (Advertising ID / `AD_ID`);
+- Informações técnicas do dispositivo e do aplicativo (como fabricante/modelo do dispositivo, sistema operacional, idioma, operadora móvel, tipo de conexão e armazenamento disponível);
+- O endereço IP do seu dispositivo, e uma localização aproximada derivada dele;
+- Informações sobre anúncios exibidos e interações com eles (tipo de anúncio, conteúdo e engajamento), usadas para entrega de anúncios, prevenção de fraude e, quando você permitir, personalização de anúncios.
+
+Antes de exibir o primeiro anúncio, o Aplicativo mostra um diálogo de consentimento. Você pode permitir ou recusar anúncios personalizados nesse momento, e pode alterar sua preferência de anúncios personalizados a qualquer momento em **Configurações**. Esses dados são processados por nossos parceiros de publicidade sob suas próprias políticas de privacidade; eles não são vinculados ao seu nome, e-mail ou qualquer conta do Aplicativo, já que o Aplicativo não possui sistema de conta.
+
+O Aplicativo não oferece compras dentro do aplicativo.
 
 ## 7. Crianças
 
@@ -162,7 +184,7 @@ Em caso de dúvidas sobre esta Política de Privacidade, entre em contato:
 
 # Política de Privacidad — Word Evolution
 
-**Última actualización:** 26 de julio de 2026
+**Última actualización:** 10 de septiembre de 2026
 
 Esta Política de Privacidad describe cómo la aplicación **Word Evolution** ("la Aplicación", "nosotros") trata la información de los usuarios. La Aplicación es desarrollada y mantenida por **Leankar.dev**.
 
@@ -176,7 +198,7 @@ Al instalar o usar la Aplicación, usted acepta los términos descritos en esta 
 
 ## 2. Resumen en una frase
 
-Word Evolution **no recopila, no transmite ni comparte datos personales con ningún servidor**. Todo el progreso, las estadísticas y la configuración del juego se almacenan **exclusivamente en su dispositivo**.
+Word Evolution almacena su progreso, estadísticas y configuración **exclusivamente en su dispositivo**; la Aplicación muestra anuncios a través de un socio publicitario externo, que procesa un identificador de publicidad del dispositivo y datos técnicos relacionados, como se describe en la Sección 6.
 
 ## 3. Qué datos almacena la Aplicación
 
@@ -197,17 +219,28 @@ Word Evolution no solicita ni accede a:
 - Cámara o micrófono;
 - Contactos, calendario u otras aplicaciones instaladas;
 - Almacenamiento externo más allá de lo necesario para su propio funcionamiento;
-- Identificadores publicitarios, datos de rastreo entre aplicaciones o datos biométricos.
+- Datos biométricos.
 
-La Aplicación funciona **totalmente sin conexión (offline)** y, en la versión publicada en las tiendas, no solicita permiso de acceso a internet.
+La Aplicación requiere acceso a internet para cargar y mostrar anuncios, como se describe en la Sección 6.
 
 ## 5. Compartición de datos con terceros
 
-No compartimos, vendemos ni transmitimos datos a terceros, porque ningún dato sale de su dispositivo. Actualmente, la Aplicación no integra ningún SDK de publicidad, servicio de análisis remoto (analítica en la nube) ni plataforma de terceros.
+Su progreso, estadísticas y configuración de juego nunca salen de su dispositivo. La Aplicación integra un SDK de publicidad de terceros — ver Sección 6 — que procesa, por su cuenta, un conjunto limitado de datos técnicos, de forma independiente de la base de datos local de la Aplicación.
 
-## 6. Anuncios y compras dentro de la aplicación (uso futuro)
+## 6. Anuncios
 
-A la fecha de esta política, la Aplicación **no muestra anuncios** ni **ofrece compras dentro de la aplicación**. En caso de que estas funciones se agreguen en versiones futuras (por ejemplo, anuncios mediante Google AdMob o compras dentro de la aplicación), esta política se actualizará previamente para describir con claridad qué datos se procesarían, con qué finalidad y con qué socios, antes de que dichas funciones entren en vigor.
+La Aplicación muestra anuncios de banner e intersticiales a través de **LevelPlay**, la plataforma de mediación de anuncios de Unity. En la configuración actual de la Aplicación, los anuncios se sirven a través de la propia red de Unity (Unity Ads e ironSource); esto puede cambiar en futuras actualizaciones, en cuyo caso esta política se actualizará en consecuencia.
+
+Para ello, la Aplicación y Unity, como nuestro socio publicitario, pueden procesar:
+
+- El identificador de publicidad de su dispositivo (Advertising ID / `AD_ID`);
+- Información técnica del dispositivo y de la aplicación (como fabricante/modelo del dispositivo, sistema operativo, idioma, operador móvil, tipo de conexión y almacenamiento disponible);
+- La dirección IP de su dispositivo, y una ubicación aproximada derivada de ella;
+- Información sobre los anuncios mostrados e interacciones con ellos (tipo de anuncio, contenido e interacción), utilizada para la entrega de anuncios, la prevención de fraude y, cuando usted lo permita, la personalización de anuncios.
+
+Antes de mostrar el primer anuncio, la Aplicación muestra un cuadro de diálogo de consentimiento. Puede permitir o rechazar los anuncios personalizados en ese momento, y puede cambiar su preferencia de anuncios personalizados en cualquier momento en **Configuración**. Estos datos son procesados por nuestros socios publicitarios bajo sus propias políticas de privacidad; no están vinculados a su nombre, correo electrónico ni a ninguna cuenta de la Aplicación, ya que la Aplicación no cuenta con sistema de cuentas.
+
+La Aplicación no ofrece compras dentro de la aplicación.
 
 ## 7. Menores de edad
 
