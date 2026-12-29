@@ -4,7 +4,7 @@ Available languages: [English](#privacy-policy--word-evolution) · [Português (
 
 ---
 
-**Last updated:** December 23, 2026
+**Last updated:** December 29, 2026
 
 This Privacy Policy describes how the **Word Evolution** app ("the App", "we") handles user information. The App is developed and maintained by **Leankar.dev**.
 
@@ -66,7 +66,7 @@ When ads are enabled, the App and Unity, as our advertising partner, may process
 - Your device's IP address, and an approximate location derived from it;
 - Information about ads shown and interacted with (ad type, content, and engagement), used for ad delivery, fraud prevention, and ad personalization.
 
-**Changing your choice.** The current version of the App has no option in Settings to change this choice. To be asked again, clear the App's data in the Android settings (see Section 9); this also deletes your progress and statistics. You can also reset or delete the advertising identifier in your device's privacy settings.
+**Changing your choice.** In versions after 1.1.0, open *Settings > Ads* in the App and turn *Allow ads* on or off at any time. When you turn it off, ads stop being shown immediately and your progress is kept. If the advertising service had already started, it stays loaded until you close the App and is not started the next time you open it. In version 1.1.0 or earlier, this option does not exist: to be asked again, clear the App's data in the Android settings (see Section 9), which also deletes your progress and statistics. You can also reset or delete the advertising identifier in your device's privacy settings.
 
 This data is processed by our advertising partners under their own privacy policies. Unity's policy: https://unity.com/legal/privacy-policy. It is not linked to your name, email, or any App account, since the App has no account system.
 
@@ -106,7 +106,7 @@ If you have questions about this Privacy Policy, please contact us:
 
 # Política de Privacidade — Word Evolution
 
-**Última atualização:** 23 de dezembro de 2026
+**Última atualização:** 29 de dezembro de 2026
 
 Esta Política de Privacidade descreve como o aplicativo **Word Evolution** ("o Aplicativo", "nós") trata as informações dos usuários. O Aplicativo é desenvolvido e mantido por **Leankar.dev**.
 
@@ -168,7 +168,7 @@ Quando os anúncios estão ativados, o Aplicativo e a Unity, como nosso parceiro
 - O endereço IP do seu dispositivo, e uma localização aproximada derivada dele;
 - Informações sobre anúncios exibidos e interações com eles (tipo de anúncio, conteúdo e engajamento), usadas para entrega de anúncios, prevenção de fraude e personalização de anúncios.
 
-**Como mudar a escolha.** A versão atual do Aplicativo não tem uma opção em Configurações para mudar essa escolha. Para que a pergunta apareça de novo, limpe os dados do Aplicativo nas configurações do Android (ver Seção 9); isso também apaga seu progresso e suas estatísticas. Você também pode redefinir ou excluir o identificador de publicidade nas configurações de privacidade do seu dispositivo.
+**Como mudar a escolha.** Nas versões posteriores à 1.1.0, abra *Configurações > Anúncios* no Aplicativo e ligue ou desligue *Permitir anúncios* quando quiser. Ao desligar, os anúncios deixam de aparecer na hora e seu progresso é mantido. Se o serviço de anúncios já tiver sido iniciado, ele continua carregado até você fechar o Aplicativo e não é iniciado na próxima abertura. Na versão 1.1.0 ou anterior, essa opção não existe: para que a pergunta apareça de novo, limpe os dados do Aplicativo nas configurações do Android (ver Seção 9), o que também apaga seu progresso e suas estatísticas. Você também pode redefinir ou excluir o identificador de publicidade nas configurações de privacidade do seu dispositivo.
 
 Esses dados são processados por nossos parceiros de publicidade sob suas próprias políticas de privacidade. Política da Unity: https://unity.com/legal/privacy-policy. Eles não são vinculados ao seu nome, e-mail ou qualquer conta do Aplicativo, já que o Aplicativo não possui sistema de conta.
 
@@ -208,7 +208,7 @@ Em caso de dúvidas sobre esta Política de Privacidade, entre em contato:
 
 # Política de Privacidad — Word Evolution
 
-**Última actualización:** 23 de diciembre de 2026
+**Última actualización:** 29 de diciembre de 2026
 
 Esta Política de Privacidad describe cómo la aplicación **Word Evolution** ("la Aplicación", "nosotros") trata la información de los usuarios. La Aplicación es desarrollada y mantenida por **Leankar.dev**.
 
@@ -270,7 +270,7 @@ Cuando los anuncios están activados, la Aplicación y Unity, como nuestro socio
 - La dirección IP de su dispositivo, y una ubicación aproximada derivada de ella;
 - Información sobre los anuncios mostrados e interacciones con ellos (tipo de anuncio, contenido e interacción), utilizada para la entrega de anuncios, la prevención de fraude y la personalización de anuncios.
 
-**Cómo cambiar la elección.** La versión actual de la Aplicación no tiene una opción en Configuración para cambiar esta elección. Para que se le vuelva a preguntar, borre los datos de la Aplicación en los ajustes de Android (ver Sección 9); esto también elimina su progreso y sus estadísticas. También puede restablecer o eliminar el identificador de publicidad en los ajustes de privacidad de su dispositivo.
+**Cómo cambiar la elección.** En las versiones posteriores a la 1.1.0, abra *Configuración > Anuncios* en la Aplicación y active o desactive *Permitir anuncios* cuando quiera. Al desactivarlo, los anuncios dejan de mostrarse de inmediato y su progreso se conserva. Si el servicio de anuncios ya se había iniciado, permanece cargado hasta que cierre la Aplicación y no se inicia la próxima vez que la abra. En la versión 1.1.0 o anteriores, esta opción no existe: para que se le vuelva a preguntar, borre los datos de la Aplicación en los ajustes de Android (ver Sección 9), lo que también elimina su progreso y sus estadísticas. También puede restablecer o eliminar el identificador de publicidad en los ajustes de privacidad de su dispositivo.
 
 Estos datos son procesados por nuestros socios publicitarios bajo sus propias políticas de privacidad. Política de Unity: https://unity.com/legal/privacy-policy. No están vinculados a su nombre, correo electrónico ni a ninguna cuenta de la Aplicación, ya que la Aplicación no cuenta con sistema de cuentas.
 
@@ -310,7 +310,7 @@ Si tiene preguntas sobre esta Política de Privacidad, contáctenos:
 
 # Politique de confidentialité — Word Evolution
 
-**Dernière mise à jour :** 23 décembre 2026
+**Dernière mise à jour :** 29 décembre 2026
 
 Cette Politique de confidentialité décrit comment l'application **Word Evolution** (« l'Application », « nous ») traite les informations des utilisateurs. L'Application est développée et maintenue par **Leankar.dev**.
 
@@ -372,7 +372,7 @@ Lorsque les publicités sont activées, l'Application et Unity, en tant que part
 - L'adresse IP de votre appareil et une localisation approximative déduite de celle-ci ;
 - Des informations sur les publicités affichées et les interactions avec celles-ci (type de publicité, contenu et engagement), utilisées pour la diffusion des publicités, la prévention de la fraude et la personnalisation des publicités.
 
-**Modifier votre choix.** La version actuelle de l'Application n'offre pas d'option dans Paramètres pour modifier ce choix. Pour que la question vous soit posée à nouveau, effacez les données de l'Application dans les paramètres d'Android (voir la Section 9) ; cela supprime aussi votre progression et vos statistiques. Vous pouvez également réinitialiser ou supprimer l'identifiant publicitaire dans les paramètres de confidentialité de votre appareil.
+**Modifier votre choix.** Dans les versions postérieures à la 1.1.0, ouvrez *Paramètres > Publicités* dans l'Application et activez ou désactivez *Autoriser les publicités* à tout moment. Lorsque vous désactivez cette option, les publicités cessent immédiatement de s'afficher et votre progression est conservée. Si le service publicitaire avait déjà démarré, il reste chargé jusqu'à la fermeture de l'Application et n'est pas démarré à la prochaine ouverture. Dans la version 1.1.0 ou antérieure, cette option n'existe pas : pour que la question vous soit posée à nouveau, effacez les données de l'Application dans les paramètres d'Android (voir la Section 9), ce qui supprime aussi votre progression et vos statistiques. Vous pouvez également réinitialiser ou supprimer l'identifiant publicitaire dans les paramètres de confidentialité de votre appareil.
 
 Ces données sont traitées par nos partenaires publicitaires selon leurs propres politiques de confidentialité. Politique d'Unity : https://unity.com/legal/privacy-policy. Elles ne sont liées ni à votre nom, ni à votre e-mail, ni à un compte de l'Application, puisque l'Application n'a pas de système de compte.
 
@@ -412,7 +412,7 @@ Pour toute question concernant cette Politique de confidentialité, contactez-no
 
 # Informativa sulla privacy — Word Evolution
 
-**Ultimo aggiornamento:** 23 dicembre 2026
+**Ultimo aggiornamento:** 29 dicembre 2026
 
 La presente Informativa sulla privacy descrive come l'applicazione **Word Evolution** ("l'Applicazione", "noi") tratta le informazioni degli utenti. L'Applicazione è sviluppata e gestita da **Leankar.dev**.
 
@@ -474,7 +474,7 @@ Quando gli annunci sono attivi, l'Applicazione e Unity, in qualità di partner p
 - L'indirizzo IP del tuo dispositivo e una posizione approssimativa ricavata da esso;
 - Informazioni sugli annunci mostrati e sulle interazioni con essi (tipo di annuncio, contenuto e coinvolgimento), usate per l'erogazione degli annunci, la prevenzione delle frodi e la personalizzazione degli annunci.
 
-**Modificare la scelta.** La versione attuale dell'Applicazione non offre un'opzione in Impostazioni per modificare questa scelta. Per ricevere di nuovo la domanda, cancella i dati dell'Applicazione nelle impostazioni di Android (vedi Sezione 9); questo elimina anche i tuoi progressi e le statistiche. Puoi inoltre reimpostare o eliminare l'identificatore pubblicitario nelle impostazioni sulla privacy del tuo dispositivo.
+**Modificare la scelta.** Nelle versioni successive alla 1.1.0, apri *Impostazioni > Annunci* nell'Applicazione e attiva o disattiva *Consenti annunci* quando vuoi. Se lo disattivi, gli annunci smettono subito di essere mostrati e i tuoi progressi vengono conservati. Se il servizio pubblicitario era già stato avviato, resta caricato finché non chiudi l'Applicazione e non viene avviato alla successiva apertura. Nella versione 1.1.0 o precedenti questa opzione non esiste: per ricevere di nuovo la domanda, cancella i dati dell'Applicazione nelle impostazioni di Android (vedi Sezione 9), il che elimina anche i tuoi progressi e le statistiche. Puoi inoltre reimpostare o eliminare l'identificatore pubblicitario nelle impostazioni sulla privacy del tuo dispositivo.
 
 Questi dati sono trattati dai nostri partner pubblicitari secondo le loro informative sulla privacy. Informativa di Unity: https://unity.com/legal/privacy-policy. Non sono collegati al tuo nome, alla tua e-mail né a un account dell'Applicazione, poiché l'Applicazione non ha un sistema di account.
 
