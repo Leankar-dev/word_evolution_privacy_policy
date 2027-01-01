@@ -4,7 +4,7 @@ Available languages: [English](#privacy-policy--word-evolution) · [Português (
 
 ---
 
-**Last updated:** December 29, 2026
+**Last updated:** December 31, 2026
 
 This Privacy Policy describes how the **Word Evolution** app ("the App", "we") handles user information. The App is developed and maintained by **Leankar.dev**.
 
@@ -61,10 +61,12 @@ The App displays banner and interstitial ads through **LevelPlay**, Unity's ad m
 
 When ads are enabled, the App and Unity, as our advertising partner, may process:
 
-- Your device's advertising identifier (Advertising ID / `AD_ID`);
+- Your device's advertising identifier (Advertising ID / `AD_ID`) and other identifiers used by the advertising service;
 - Technical device and app information (such as device manufacturer/model, operating system, language, mobile carrier, connection type, and available storage);
 - Your device's IP address, and an approximate location derived from it;
-- Information about ads shown and interacted with (ad type, content, and engagement), used for ad delivery, fraud prevention, and ad personalization.
+- Information about ads shown and interacted with (ad type, content, and engagement), used for ad delivery, fraud prevention, and ad personalization;
+- App usage times, used to measure how often users return to the App and to show more relevant ads;
+- Diagnostic data about the App and the advertising service, used to keep the service working and to analyze its performance.
 
 **Changing your choice.** In versions after 1.1.0, open *Settings > Ads* in the App and turn *Allow ads* on or off at any time. When you turn it off, ads stop being shown immediately and your progress is kept. If the advertising service had already started, the App informs it that you withdrew your consent; the service stays loaded until you close the App and is not started the next time you open it. In version 1.1.0 or earlier, this option does not exist: to be asked again, clear the App's data in the Android settings (see Section 9), which also deletes your progress and statistics. You can also reset or delete the advertising identifier in your device's privacy settings.
 
@@ -106,7 +108,7 @@ If you have questions about this Privacy Policy, please contact us:
 
 # Política de Privacidade — Word Evolution
 
-**Última atualização:** 29 de dezembro de 2026
+**Última atualização:** 31 de dezembro de 2026
 
 Esta Política de Privacidade descreve como o aplicativo **Word Evolution** ("o Aplicativo", "nós") trata as informações dos usuários. O Aplicativo é desenvolvido e mantido por **Leankar.dev**.
 
@@ -163,10 +165,12 @@ O Aplicativo exibe anúncios em banner e intersticiais por meio do **LevelPlay**
 
 Quando os anúncios estão ativados, o Aplicativo e a Unity, como nosso parceiro de publicidade, podem processar:
 
-- O identificador de publicidade do seu dispositivo (Advertising ID / `AD_ID`);
+- O identificador de publicidade do seu dispositivo (Advertising ID / `AD_ID`) e outros identificadores usados pelo serviço de anúncios;
 - Informações técnicas do dispositivo e do aplicativo (como fabricante/modelo do dispositivo, sistema operacional, idioma, operadora móvel, tipo de conexão e armazenamento disponível);
 - O endereço IP do seu dispositivo, e uma localização aproximada derivada dele;
-- Informações sobre anúncios exibidos e interações com eles (tipo de anúncio, conteúdo e engajamento), usadas para entrega de anúncios, prevenção de fraude e personalização de anúncios.
+- Informações sobre anúncios exibidos e interações com eles (tipo de anúncio, conteúdo e engajamento), usadas para entrega de anúncios, prevenção de fraude e personalização de anúncios;
+- Tempo de uso do Aplicativo, usado para medir com que frequência os usuários voltam a ele e para exibir anúncios mais relevantes;
+- Dados de diagnóstico do Aplicativo e do serviço de anúncios, usados para manter o serviço funcionando e analisar seu desempenho.
 
 **Como mudar a escolha.** Nas versões posteriores à 1.1.0, abra *Configurações > Anúncios* no Aplicativo e ligue ou desligue *Permitir anúncios* quando quiser. Ao desligar, os anúncios deixam de aparecer na hora e seu progresso é mantido. Se o serviço de anúncios já tiver sido iniciado, o Aplicativo informa a ele que você retirou o consentimento; o serviço continua carregado até você fechar o Aplicativo e não é iniciado na próxima abertura. Na versão 1.1.0 ou anterior, essa opção não existe: para que a pergunta apareça de novo, limpe os dados do Aplicativo nas configurações do Android (ver Seção 9), o que também apaga seu progresso e suas estatísticas. Você também pode redefinir ou excluir o identificador de publicidade nas configurações de privacidade do seu dispositivo.
 
@@ -208,7 +212,7 @@ Em caso de dúvidas sobre esta Política de Privacidade, entre em contato:
 
 # Política de Privacidad — Word Evolution
 
-**Última actualización:** 29 de diciembre de 2026
+**Última actualización:** 31 de diciembre de 2026
 
 Esta Política de Privacidad describe cómo la aplicación **Word Evolution** ("la Aplicación", "nosotros") trata la información de los usuarios. La Aplicación es desarrollada y mantenida por **Leankar.dev**.
 
@@ -265,10 +269,12 @@ La Aplicación muestra anuncios de banner e intersticiales a través de **LevelP
 
 Cuando los anuncios están activados, la Aplicación y Unity, como nuestro socio publicitario, pueden procesar:
 
-- El identificador de publicidad de su dispositivo (Advertising ID / `AD_ID`);
+- El identificador de publicidad de su dispositivo (Advertising ID / `AD_ID`) y otros identificadores utilizados por el servicio de anuncios;
 - Información técnica del dispositivo y de la aplicación (como fabricante/modelo del dispositivo, sistema operativo, idioma, operador móvil, tipo de conexión y almacenamiento disponible);
 - La dirección IP de su dispositivo, y una ubicación aproximada derivada de ella;
-- Información sobre los anuncios mostrados e interacciones con ellos (tipo de anuncio, contenido e interacción), utilizada para la entrega de anuncios, la prevención de fraude y la personalización de anuncios.
+- Información sobre los anuncios mostrados e interacciones con ellos (tipo de anuncio, contenido e interacción), utilizada para la entrega de anuncios, la prevención de fraude y la personalización de anuncios;
+- Tiempo de uso de la Aplicación, utilizado para medir con qué frecuencia los usuarios vuelven a ella y para mostrar anuncios más relevantes;
+- Datos de diagnóstico de la Aplicación y del servicio de anuncios, utilizados para mantener el servicio en funcionamiento y analizar su rendimiento.
 
 **Cómo cambiar la elección.** En las versiones posteriores a la 1.1.0, abra *Configuración > Anuncios* en la Aplicación y active o desactive *Permitir anuncios* cuando quiera. Al desactivarlo, los anuncios dejan de mostrarse de inmediato y su progreso se conserva. Si el servicio de anuncios ya se había iniciado, la Aplicación le informa de que usted retiró su consentimiento; el servicio permanece cargado hasta que cierre la Aplicación y no se inicia la próxima vez que la abra. En la versión 1.1.0 o anteriores, esta opción no existe: para que se le vuelva a preguntar, borre los datos de la Aplicación en los ajustes de Android (ver Sección 9), lo que también elimina su progreso y sus estadísticas. También puede restablecer o eliminar el identificador de publicidad en los ajustes de privacidad de su dispositivo.
 
@@ -310,7 +316,7 @@ Si tiene preguntas sobre esta Política de Privacidad, contáctenos:
 
 # Politique de confidentialité — Word Evolution
 
-**Dernière mise à jour :** 29 décembre 2026
+**Dernière mise à jour :** 31 décembre 2026
 
 Cette Politique de confidentialité décrit comment l'application **Word Evolution** (« l'Application », « nous ») traite les informations des utilisateurs. L'Application est développée et maintenue par **Leankar.dev**.
 
@@ -367,10 +373,12 @@ L'Application affiche des bannières et des publicités interstitielles par l'in
 
 Lorsque les publicités sont activées, l'Application et Unity, en tant que partenaire publicitaire, peuvent traiter :
 
-- L'identifiant publicitaire de votre appareil (Advertising ID / `AD_ID`) ;
+- L'identifiant publicitaire de votre appareil (Advertising ID / `AD_ID`) et d'autres identifiants utilisés par le service publicitaire ;
 - Des informations techniques sur l'appareil et l'application (telles que le fabricant/modèle, le système d'exploitation, la langue, l'opérateur mobile, le type de connexion et le stockage disponible) ;
 - L'adresse IP de votre appareil et une localisation approximative déduite de celle-ci ;
-- Des informations sur les publicités affichées et les interactions avec celles-ci (type de publicité, contenu et engagement), utilisées pour la diffusion des publicités, la prévention de la fraude et la personnalisation des publicités.
+- Des informations sur les publicités affichées et les interactions avec celles-ci (type de publicité, contenu et engagement), utilisées pour la diffusion des publicités, la prévention de la fraude et la personnalisation des publicités ;
+- Le temps d'utilisation de l'Application, utilisé pour mesurer la fréquence à laquelle les utilisateurs y reviennent et pour afficher des publicités plus pertinentes ;
+- Des données de diagnostic sur l'Application et le service publicitaire, utilisées pour assurer le fonctionnement du service et analyser ses performances.
 
 **Modifier votre choix.** Dans les versions postérieures à la 1.1.0, ouvrez *Paramètres > Publicités* dans l'Application et activez ou désactivez *Autoriser les publicités* à tout moment. Lorsque vous désactivez cette option, les publicités cessent immédiatement de s'afficher et votre progression est conservée. Si le service publicitaire avait déjà démarré, l'Application l'informe que vous avez retiré votre consentement ; le service reste chargé jusqu'à la fermeture de l'Application et n'est pas démarré à la prochaine ouverture. Dans la version 1.1.0 ou antérieure, cette option n'existe pas : pour que la question vous soit posée à nouveau, effacez les données de l'Application dans les paramètres d'Android (voir la Section 9), ce qui supprime aussi votre progression et vos statistiques. Vous pouvez également réinitialiser ou supprimer l'identifiant publicitaire dans les paramètres de confidentialité de votre appareil.
 
@@ -412,7 +420,7 @@ Pour toute question concernant cette Politique de confidentialité, contactez-no
 
 # Informativa sulla privacy — Word Evolution
 
-**Ultimo aggiornamento:** 29 dicembre 2026
+**Ultimo aggiornamento:** 31 dicembre 2026
 
 La presente Informativa sulla privacy descrive come l'applicazione **Word Evolution** ("l'Applicazione", "noi") tratta le informazioni degli utenti. L'Applicazione è sviluppata e gestita da **Leankar.dev**.
 
@@ -469,10 +477,12 @@ L'Applicazione mostra annunci banner e interstitial tramite **LevelPlay**, la pi
 
 Quando gli annunci sono attivi, l'Applicazione e Unity, in qualità di partner pubblicitario, possono trattare:
 
-- L'identificatore pubblicitario del tuo dispositivo (Advertising ID / `AD_ID`);
+- L'identificatore pubblicitario del tuo dispositivo (Advertising ID / `AD_ID`) e altri identificatori usati dal servizio pubblicitario;
 - Informazioni tecniche sul dispositivo e sull'applicazione (come produttore/modello, sistema operativo, lingua, operatore mobile, tipo di connessione e spazio di archiviazione disponibile);
 - L'indirizzo IP del tuo dispositivo e una posizione approssimativa ricavata da esso;
-- Informazioni sugli annunci mostrati e sulle interazioni con essi (tipo di annuncio, contenuto e coinvolgimento), usate per l'erogazione degli annunci, la prevenzione delle frodi e la personalizzazione degli annunci.
+- Informazioni sugli annunci mostrati e sulle interazioni con essi (tipo di annuncio, contenuto e coinvolgimento), usate per l'erogazione degli annunci, la prevenzione delle frodi e la personalizzazione degli annunci;
+- Il tempo di utilizzo dell'Applicazione, usato per misurare con quale frequenza gli utenti vi ritornano e per mostrare annunci più pertinenti;
+- Dati diagnostici sull'Applicazione e sul servizio pubblicitario, usati per mantenere il servizio funzionante e analizzarne le prestazioni.
 
 **Modificare la scelta.** Nelle versioni successive alla 1.1.0, apri *Impostazioni > Annunci* nell'Applicazione e attiva o disattiva *Consenti annunci* quando vuoi. Se lo disattivi, gli annunci smettono subito di essere mostrati e i tuoi progressi vengono conservati. Se il servizio pubblicitario era già stato avviato, l'Applicazione lo informa che hai revocato il consenso; il servizio resta caricato finché non chiudi l'Applicazione e non viene avviato alla successiva apertura. Nella versione 1.1.0 o precedenti questa opzione non esiste: per ricevere di nuovo la domanda, cancella i dati dell'Applicazione nelle impostazioni di Android (vedi Sezione 9), il che elimina anche i tuoi progressi e le statistiche. Puoi inoltre reimpostare o eliminare l'identificatore pubblicitario nelle impostazioni sulla privacy del tuo dispositivo.
 
